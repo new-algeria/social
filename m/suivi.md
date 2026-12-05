@@ -9,4 +9,4 @@
 | 0asvvuup | Espérance de vie, Benguella (Instagram, TikTok, Facebook) | 30/11/2026 20 h 30 | 01/12/2026 |
 | y7qyc1ys | Alger, n° 1 en Algérie, nouveau design (Instagram, TikTok, Facebook) | 02/12/2026 20 h 30 | 03/12/2026 |
 | er0u0x0a | Patrimoine de l'Algérie à l'UNESCO (Instagram, TikTok, Facebook) | 04/12/2026 20 h 30 | 05/12/2026 |
-| cnpb8gse | Algérie × Corée du Sud, partenaires (TikTok) | 05/12/2026 20 h 30 | 06/12/2026 |
+| cnpb8gse | Algérie × Corée du Sud, partenaires (Instagram, TikTok, Facebook) | 05/12/2026 20 h 30 | 06/12/2026 |
