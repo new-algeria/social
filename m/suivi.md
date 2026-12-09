@@ -12,3 +12,4 @@
 | cnpb8gse | Algérie × Corée du Sud, partenaires (Instagram, TikTok, Facebook) | 05/12/2026 20 h 30 | 06/12/2026 |
 | 404976l6 | Médailles olympiques et paralympiques (Instagram, TikTok, Facebook) | 14/12/2026 20 h 30 | 15/12/2026 |
 | us5ket3k | Potentiel solaire (Instagram, TikTok, Facebook) | 18/12/2026 20 h 30 | 19/12/2026 |
+| efwxi5r1 | L'Algérie, un pays jeune (Instagram, TikTok, Facebook) | 16/12/2026 20 h 30 | 17/12/2026 |
