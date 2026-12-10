@@ -16,3 +16,6 @@
 | 4bik7ktu | La recherche algérienne explose (Instagram, TikTok, Facebook) | 23/12/2026 20 h 30 | 24/12/2026 |
 | fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, Facebook) | 25/12/2026 20 h 30 | 26/12/2026 |
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, Facebook) | 28/12/2026 20 h 30 | 29/12/2026 |
+| wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 01/01/2027 20 h 30 | 02/01/2027 |
+| gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
+| 1c63v41b | PDF des carrousels LinkedIn (10 posts, du 11/12 au 24/12) | 24/12/2026 12 h 30 | 25/12/2026 |
