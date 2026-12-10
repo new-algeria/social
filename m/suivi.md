@@ -18,4 +18,4 @@
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, LinkedIn) | 28/12/2026 20 h 30 | 29/12/2026 |
 | wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 01/01/2027 20 h 30 | 02/01/2027 |
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
-| 1c63v41b | PDF des carrousels LinkedIn (10 posts, du 11/12 au 24/12) | 24/12/2026 12 h 30 | 25/12/2026 |
+| 1c63v41b | PDF des carrousels LinkedIn (10 posts, du 11/12 au 24/12, agriculture le 22/12) | 24/12/2026 12 h 30 | 25/12/2026 |
