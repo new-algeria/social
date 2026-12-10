@@ -1,14 +1,14 @@
 | Dossier | Post | Publication | À supprimer après |
 |---|---|---|---|
 | mt3205vq | 8 Algériens sur 10 connectés, internet et 5G (Instagram, TikTok, LinkedIn) | 07/12/2026 20 h 30 | 25/12/2026 (vignette LinkedIn) |
-| amiiuzqw | BAC 2026, moyennes d'orientation (Instagram, TikTok, LinkedIn) | 09/12/2026 20 h 30 | à garder (rattrapage LinkedIn) |
+| amiiuzqw | BAC 2026, moyennes d'orientation (Instagram, TikTok, LinkedIn) | 09/12/2026 20 h 30 | 25/12/2026 (carrousel LinkedIn) |
 | 12l49plh | Oran en chiffres (Instagram, TikTok, LinkedIn) | 11/12/2026 20 h 30 | 12/12/2026 |
 | bl19014g | Bibliothèques (Instagram, TikTok, LinkedIn) | 25/11/2026 19 h 43 | à garder (rattrapage LinkedIn) |
 | mu8gmobo | Séismes, version positive (Instagram, TikTok, LinkedIn) | 30/12/2026 20 h 30 | 31/12/2026 |
-| 0asvvuup | Espérance de vie, Benguella (Instagram, TikTok, LinkedIn) | 30/11/2026 20 h 30 | à garder (rattrapage LinkedIn) |
-| y7qyc1ys | Alger, n° 1 en Algérie, nouveau design (Instagram, TikTok, LinkedIn) | 02/12/2026 20 h 30 | 25/12/2026 (vignette LinkedIn) |
+| 0asvvuup | Espérance de vie, Benguella (Instagram, TikTok, LinkedIn) | 30/11/2026 20 h 30 | 25/12/2026 (carrousel LinkedIn) |
+| y7qyc1ys | Alger, n° 1 en Algérie, nouveau design (Instagram, TikTok, LinkedIn) | 02/12/2026 20 h 30 | dès que possible (plus utilisé) |
 | er0u0x0a | Patrimoine de l'Algérie à l'UNESCO (Instagram, TikTok, LinkedIn) | 04/12/2026 20 h 30 | 25/12/2026 (vignette LinkedIn) |
-| cnpb8gse | Algérie × Corée du Sud, partenaires (Instagram, TikTok, LinkedIn) | 05/12/2026 20 h 30 | 25/12/2026 (vignette LinkedIn) |
+| cnpb8gse | Algérie × Corée du Sud, partenaires (Instagram, TikTok, LinkedIn) | 05/12/2026 20 h 30 | dès que possible (plus utilisé) |
 | 404976l6 | Médailles olympiques et paralympiques (Instagram, TikTok, LinkedIn) | 14/12/2026 20 h 30 | 15/12/2026 |
 | us5ket3k | Potentiel solaire (Instagram, TikTok, LinkedIn) | 18/12/2026 20 h 30 | 19/12/2026 |
 | efwxi5r1 | L'Algérie, un pays jeune (Instagram, TikTok, LinkedIn) | 16/12/2026 20 h 30 | 17/12/2026 |
