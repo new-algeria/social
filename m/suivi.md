@@ -1,6 +1,6 @@
 | Dossier | Post | Publication | À supprimer après |
 |---|---|---|---|
-| mt3205vq | 8 Algériens sur 10 connectés, internet et 5G (Instagram, TikTok, LinkedIn) | 07/12/2026 20 h 30 | 25/12/2026 (vignette LinkedIn) |
+| mt3205vq | 8 Algériens sur 10 connectés, internet et 5G (Instagram, TikTok, LinkedIn) | 07/12/2026 20 h 30 | 30/12/2026 (vignette LinkedIn, Internet/5G décalé au 29/12) |
 | amiiuzqw | BAC 2026, moyennes d'orientation (Instagram, TikTok, LinkedIn) | 09/12/2026 20 h 30 | 25/12/2026 (carrousel LinkedIn) |
 | 12l49plh | Oran en chiffres (Instagram, TikTok, LinkedIn) | 11/12/2026 20 h 30 | 12/12/2026 |
 | bl19014g | Bibliothèques (Instagram, TikTok, LinkedIn) | 25/11/2026 19 h 43 | à garder (rattrapage LinkedIn) |
@@ -18,4 +18,5 @@
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, LinkedIn) | 28/12/2026 20 h 30 | 29/12/2026 |
 | wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 01/01/2027 20 h 30 | 02/01/2027 |
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
-| 1c63v41b | PDF des carrousels LinkedIn (10 posts, du 11/12 au 24/12, agriculture le 22/12) | 24/12/2026 12 h 30 | 25/12/2026 |
+| 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, Internet/5G décalé au 29/12) | 29/12/2026 12 h 30 | 30/12/2026 |
+| bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
