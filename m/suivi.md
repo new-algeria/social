@@ -2,7 +2,7 @@
 |---|---|---|---|
 | mt3205vq | 8 Algériens sur 10 connectés, internet et 5G (Instagram, TikTok, LinkedIn) | 07/12/2026 20 h 30 | 30/12/2026 (vignette LinkedIn, Internet/5G décalé au 29/12) |
 | amiiuzqw | BAC 2026, moyennes d'orientation (Instagram, TikTok, LinkedIn) | 09/12/2026 20 h 30 | 25/12/2026 (carrousel LinkedIn) |
-| 12l49plh | Oran en chiffres (Instagram, TikTok, LinkedIn) | 11/12/2026 20 h 30 | 12/12/2026 |
+| 12l49plh | Oran en chiffres (Instagram, TikTok, LinkedIn) | 13/12/2026 20 h 30 | 14/12/2026 |
 | bl19014g | Bibliothèques (Instagram, TikTok, LinkedIn) | 25/11/2026 19 h 43 | à garder (rattrapage LinkedIn) |
 | mu8gmobo | Séismes, version positive (Instagram, TikTok, LinkedIn) | 30/12/2026 20 h 30 | 31/12/2026 |
 | 0asvvuup | Espérance de vie, Benguella (Instagram, TikTok, LinkedIn) | 30/11/2026 20 h 30 | 25/12/2026 (carrousel LinkedIn) |
@@ -10,13 +10,13 @@
 | er0u0x0a | Patrimoine de l'Algérie à l'UNESCO (Instagram, TikTok, LinkedIn) | 04/12/2026 20 h 30 | 25/12/2026 (vignette LinkedIn) |
 | cnpb8gse | Algérie × Corée du Sud, partenaires (Instagram, TikTok, LinkedIn) | 05/12/2026 20 h 30 | dès que possible (plus utilisé) |
 | 404976l6 | Médailles olympiques et paralympiques (Instagram, TikTok, LinkedIn) | 14/12/2026 20 h 30 | 15/12/2026 |
-| us5ket3k | Potentiel solaire (Instagram, TikTok, LinkedIn) | 18/12/2026 20 h 30 | 19/12/2026 |
+| us5ket3k | Potentiel solaire (Instagram, TikTok, LinkedIn) | 20/12/2026 20 h 30 | 21/12/2026 |
 | efwxi5r1 | L'Algérie, un pays jeune (Instagram, TikTok, LinkedIn) | 16/12/2026 20 h 30 | 17/12/2026 |
 | w54tky96 | Les Algériens dans le monde, diaspora (Instagram, TikTok, LinkedIn) | 21/12/2026 20 h 30 | 22/12/2026 |
 | 4bik7ktu | La recherche algérienne explose (Instagram, TikTok, LinkedIn) | 23/12/2026 20 h 30 | 24/12/2026 |
-| fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, LinkedIn) | 25/12/2026 20 h 30 | 26/12/2026 |
+| fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, LinkedIn) | 27/12/2026 20 h 30 | 28/12/2026 |
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, LinkedIn) | 28/12/2026 20 h 30 | 29/12/2026 |
-| wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 01/01/2027 20 h 30 | 02/01/2027 |
+| wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 03/01/2027 20 h 30 | 04/01/2027 |
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
 | 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, Internet/5G décalé au 29/12) | 29/12/2026 12 h 30 | 30/12/2026 |
 | bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
