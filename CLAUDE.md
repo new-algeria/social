@@ -14,6 +14,7 @@ Il ne doit **jamais être référencé** ni lié depuis un site, un post ou un R
 
 ## Format des posts (DA du propriétaire)
 - **Jamais de post le vendredi ni le samedi** (week-end en Algérie : un post LinkedIn du vendredi n'a eu que 5 likes). Publier du dimanche au jeudi.
+- **LinkedIn le matin à 7 h 30 (heure d'Alger)**, avant le travail. Instagram et TikTok restent le soir (20 h 30).
 - **Mettre l'Algérie en valeur à chaque post** : photo de l'Algérie en slide 1 quand c'est possible (paysage, ville, monument, fierté nationale), angle positif, chiffres qui parlent des Algériens.
 - Carrousels de 5 slides 1080 × 1350, photo réaliste et accrocheuse en haut de la slide 1.
 - **Les photos sont toujours choisies et fournies par le propriétaire** (il a l'œil) : ne jamais en chercher ni en choisir une soi-même. Pour un nouveau post, lui demander la photo ; en attendant, préparer les textes et le reste du carrousel.
