@@ -3,7 +3,7 @@
 | mt3205vq | 8 Algériens sur 10 connectés, internet et 5G (Instagram, TikTok, LinkedIn) | 07/12/2026 20 h 30 | 30/12/2026 (vignette LinkedIn, Internet/5G décalé au 29/12) |
 | amiiuzqw | BAC 2026, moyennes d'orientation (Instagram, TikTok, LinkedIn) | 09/12/2026 20 h 30 | 25/12/2026 (carrousel LinkedIn) |
 | 12l49plh | Oran en chiffres (Instagram, TikTok, LinkedIn) | 13/12/2026 20 h 30 | 14/12/2026 |
-| bl19014g | Bibliothèques (Instagram, TikTok, LinkedIn) | 25/11/2026 19 h 43 | à garder (rattrapage LinkedIn) |
+| bl19014g | Bibliothèques (Instagram, TikTok, LinkedIn) | 25/11/2026 19 h 43 | dès que possible (copié dans ssjghg38) |
 | mu8gmobo | Séismes, version positive (Instagram, TikTok, LinkedIn) | 30/12/2026 20 h 30 | 31/12/2026 |
 | 0asvvuup | Espérance de vie, Benguella (Instagram, TikTok, LinkedIn) | 30/11/2026 20 h 30 | 25/12/2026 (carrousel LinkedIn) |
 | y7qyc1ys | Alger, n° 1 en Algérie, nouveau design (Instagram, TikTok, LinkedIn) | 02/12/2026 20 h 30 | dès que possible (plus utilisé) |
@@ -20,3 +20,4 @@
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
 | 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, Internet/5G décalé au 29/12) | 29/12/2026 12 h 30 | 30/12/2026 |
 | bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
+| ssjghg38 | PDF et vignettes des carrousels LinkedIn : Sommets, Séismes, La nuit, Climat, Bibliothèques | 28/12/2026 → 05/01/2027 9 h 10 | 06/01/2027 |
