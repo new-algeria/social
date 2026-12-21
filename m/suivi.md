@@ -21,3 +21,4 @@
 | 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, agriculture décalé au 27/12, Internet/5G au 29/12) | 29/12/2026 12 h 30 | 30/12/2026 |
 | bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
 | ssjghg38 | PDF et vignettes des carrousels LinkedIn : Sommets, Séismes, La nuit, Climat, Bibliothèques | 28/12/2026 → 05/01/2027 9 h 10 | 06/01/2027 |
+| nzev9fhf | Alger, n° 1 en Algérie, carrousel LinkedIn (slides de y7qyc1ys) | 22/12/2026 9 h 10 | 23/12/2026 |
