@@ -14,11 +14,11 @@
 | efwxi5r1 | L'Algérie, un pays jeune (Instagram, TikTok, LinkedIn) | 16/12/2026 20 h 30 | 17/12/2026 |
 | w54tky96 | Les Algériens dans le monde, diaspora (Instagram, TikTok, LinkedIn) | 21/12/2026 20 h 30 | 22/12/2026 |
 | 4bik7ktu | La recherche algérienne explose (Instagram, TikTok, LinkedIn) | 23/12/2026 20 h 30 | 24/12/2026 |
-| fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, LinkedIn) | 27/12/2026 20 h 30 | 28/12/2026 |
+| fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, LinkedIn) | 27/12/2026 20 h 30 (LinkedIn : 10/01/2027 9 h 10, vignette) | 11/01/2027 |
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, LinkedIn) | 28/12/2026 20 h 30 | 29/12/2026 |
 | wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 03/01/2027 20 h 30 | 04/01/2027 |
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
-| 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, agriculture décalé au 27/12, Internet/5G au 29/12) | 29/12/2026 12 h 30 | 30/12/2026 |
+| 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, agriculture décalé au 10/01/2027, Internet/5G au 29/12) | 10/01/2027 9 h 10 | 11/01/2027 |
 | bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
 | ssjghg38 | PDF et vignettes des carrousels LinkedIn : Sommets, Séismes, La nuit, Climat, Bibliothèques | 28/12/2026 → 05/01/2027 9 h 10 | 06/01/2027 |
 | nzev9fhf | Alger, n° 1 en Algérie, carrousel LinkedIn (slides de y7qyc1ys) | 22/12/2026 9 h 10 | 23/12/2026 |
