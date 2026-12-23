@@ -1,0 +1,31 @@
+<!doctype html><meta charset=utf8><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:Inter;color:#fff;
+background:radial-gradient(900px 620px at 50% 66%,#0c4a3a 0%,#07291f 45%,#041611 100%)}
+canvas{position:absolute;inset:0;width:1080px;height:1350px}
+.t{position:absolute;left:72px;right:72px;top:64px}
+.s{display:inline-flex;font-weight:600;font-size:30px;color:#6ee7b7;margin-bottom:22px}
+h1{font-family:"Inter Display",Inter;font-weight:800;font-size:98px;line-height:1.02;letter-spacing:-.035em}
+h1 b{color:#34d399;font-weight:800} h1 svg{height:62px;width:93px;border-radius:8px;vertical-align:-4px;margin-left:10px}
+.f{position:absolute;left:72px;right:72px;bottom:50px;display:flex;justify-content:space-between;align-items:flex-end}
+.f img{height:62px;margin-left:-6px}.l{font-size:20px;line-height:1.4;color:#a7c9bd;text-align:right}
+h1{font-size:94px!important;white-space:nowrap}p{font-size:32px;font-weight:500;color:#a7d7c5;margin:26px 0 20px}
+.e{display:flex;justify-content:space-between}.e div{width:164px;text-align:center;font-size:23px;font-weight:600;color:#d1fae5}.e span{display:flex;width:164px;height:140px;border-radius:30px;background:#fff;align-items:center;justify-content:center;margin-bottom:12px}.e img{width:114px;height:114px;object-fit:contain}
+h2{font-family:"Inter Display",Inter;font-size:62px;font-weight:700;letter-spacing:-.03em;margin-top:34px}h2 b{color:#34d399;font-weight:800}</style><canvas id=c width=2160 height=2700></canvas>
+<div class=t><h1>Déjà <b>624</b> membres <svg viewBox="0 0 900 600"><path fill="#006233" d="M0 0h450v600H0z"/><path fill="#fff" d="M450 0h450v600H450z"/><mask id="m"><path fill="#fff" d="M0 0h900v600H0z"/><circle cx="487.5" cy="300" r="120"/></mask><circle cx="450" cy="300" r="150" fill="#D21034" mask="url(#m)"/><polygon fill="#D21034" points="415.0,300.0 466.8,283.2 466.8,228.7 498.9,272.8 550.7,255.9 518.6,300.0 550.7,344.1 498.9,327.2 466.8,371.3 466.8,316.8"/></svg></h1><p>venus notamment de</p><div class=e><div><span><img src=enp.webp></span>ENP</div><div><span><img src=ensia.webp></span>ENSIA</div><div><span><img src=esi.webp></span>ESI</div><div><span><img src=usthb.webp></span>USTHB</div><div><span><img src=usto-mb.webp></span>USTO-MB</div></div><h2><b>5 695</b> téléchargements</h2></div>
+<div class=f><img src=logo.png><div class=l>Sur la carte : la population de l’Algérie<br>(estimations 2025, communes voisines regroupées)<br>Sources : WorldPop, GeoAlgeria</div></div>
+<script src=d.js></script><script>
+const c=document.getElementById('c').getContext('2d');c.scale(2,2);
+const {pts,W}=D,X=W.flat().map(p=>p[0]),Y=W.flat().map(p=>p[1]),x0=Math.min(...X),x1=Math.max(...X),y1=Math.max(...Y);
+const S=960/(x1-x0),T=.455,OX=60,OY=752;const P=(x,y)=>[OX+(x-x0)*S,OY+(y1-y)*S*T];
+const trace=(r,d)=>{c.beginPath();r.forEach((p,i)=>{const[a,b]=P(...p);i?c.lineTo(a,b+d):c.moveTo(a,b+d)});c.closePath()};
+c.save();c.shadowColor='rgba(16,185,129,.45)';c.shadowBlur=90;c.fillStyle='#0b3b2e';W.forEach(r=>{trace(r,20);c.fill()});c.restore();
+for(let d=26;d>0;d--){c.fillStyle=c.strokeStyle=`rgb(${6+(26-d)*.3},${50+(26-d)*1.4},${39+(26-d)})`;c.lineWidth=1;W.forEach(r=>{trace(r,d);c.fill();c.stroke()})}
+const g=c.createLinearGradient(0,OY,0,OY+450);g.addColorStop(0,'#0f5a45');g.addColorStop(1,'#0a3f31');
+W.forEach(r=>{trace(r,0);c.fillStyle=g;c.fill();c.strokeStyle='rgba(110,231,183,.28)';c.lineWidth=1;c.stroke()});
+const M=Math.max(...pts.map(p=>p[2]||0)),H=165;
+pts.sort((a,b)=>b[1]-a[1]).forEach(([x,y,n])=>{if(!n)return;const[a,b]=P(x,y),h=Math.max(3,n/M*H),w=1.6+Math.min(3.4,h/50);
+ const k=c.createLinearGradient(0,b,0,b-h);const t=Math.min(1,h/90);
+ k.addColorStop(0,'rgba(16,185,129,.25)');k.addColorStop(.55,'rgba(52,211,153,.9)');k.addColorStop(1,t>.35?'#fef9c3':'#a7f3d0');
+ c.fillStyle=k;c.beginPath();c.moveTo(a-w,b);c.lineTo(a,b-h);c.lineTo(a+w,b);c.fill();
+ if(h>16){c.save();c.globalCompositeOperation='lighter';const R=5+Math.min(16,h/9),q=c.createRadialGradient(a,b-h+1,0,a,b-h+1,R);q.addColorStop(0,'rgba(254,249,195,.7)');q.addColorStop(.18,'rgba(254,240,138,.22)');q.addColorStop(.5,'rgba(167,243,208,.06)');q.addColorStop(1,'rgba(167,243,208,0)');c.fillStyle=q;c.beginPath();c.arc(a,b-h+1,R,0,7);c.fill();c.restore()}});
+</script>
