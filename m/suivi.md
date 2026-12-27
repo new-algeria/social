@@ -24,3 +24,4 @@
 | nzev9fhf | Alger, n° 1 en Algérie, carrousel LinkedIn (slides de y7qyc1ys) | 22/12/2026 9 h 10 | 23/12/2026 |
 | anna50ms | Barrages vus par satellite (06/01), Constantine en chiffres (07/01), Acier et ciment (11/01) : Instagram, TikTok, LinkedIn | 06/01 → 11/01/2027 | 12/01/2027 |
 | zj848io0 | Posts X de data-dz, 9 visuels (X, Buffer projet 2 ; images copiées par Buffer) | 29/12/2026 → 02/02/2027 12 h 30 | 03/02/2027 |
+| bim4sxn4 | Animaux d'Algérie (Instagram, TikTok ; PDF LinkedIn prêt, pas programmé ; images copiées par Buffer) | 14/01/2027 20 h 30 | 15/01/2027 |
