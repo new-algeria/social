@@ -20,8 +20,9 @@
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
 | 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, agriculture décalé au 10/01/2027, Internet/5G au 29/12) | 10/01/2027 9 h 10 | 11/01/2027 |
 | bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
-| ssjghg38 | PDF et vignettes des carrousels LinkedIn : Sommets, Séismes, La nuit, Climat, Bibliothèques | 28/12/2026 → 05/01/2027 9 h 10 | 06/01/2027 |
+| ssjghg38 | PDF et vignettes des carrousels LinkedIn : Sommets (publié le 28/12), La nuit (03/01/2027) ; Séismes, Climat et Bibliothèques en brouillon, sans date | 03/01/2027 9 h 10, puis à reprogrammer | **à garder** tant que les trois brouillons LinkedIn ne sont pas publiés |
 | nzev9fhf | Alger, n° 1 en Algérie, carrousel LinkedIn (slides de y7qyc1ys) | 22/12/2026 9 h 10 | 23/12/2026 |
 | anna50ms | Barrages vus par satellite (06/01), Constantine en chiffres (07/01), Acier et ciment (11/01) : Instagram, TikTok, LinkedIn | 06/01 → 11/01/2027 | 12/01/2027 |
 | zj848io0 | Posts X de data-dz, 9 visuels (X, Buffer projet 2 ; images copiées par Buffer) | 29/12/2026 → 02/02/2027 12 h 30 | 03/02/2027 |
 | bim4sxn4 | Animaux d'Algérie (Instagram, TikTok ; PDF LinkedIn prêt, pas programmé ; images copiées par Buffer) | 14/01/2027 20 h 30 | 15/01/2027 |
+| dlybr9u8 | Posts « coulisses » LinkedIn (IA, robots, barrages) et images X corrigées (IA, robots) ; images copiées par Buffer | 29/12/2026 → 12/01/2027 | 13/01/2027 |
