@@ -14,7 +14,7 @@
 | efwxi5r1 | L'Algérie, un pays jeune (Instagram, TikTok, LinkedIn) | 16/12/2026 20 h 30 | 17/12/2026 |
 | w54tky96 | Les Algériens dans le monde, diaspora (Instagram, TikTok, LinkedIn) | 21/12/2026 20 h 30 | 22/12/2026 |
 | 4bik7ktu | La recherche algérienne explose (Instagram, TikTok, LinkedIn) | 23/12/2026 20 h 30 | 24/12/2026 |
-| fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, LinkedIn) | 29/12/2026 20 h 30 (LinkedIn : 10/01/2027 9 h 10, vignette) | 11/01/2027 |
+| fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, LinkedIn) | 05/01/2027 20 h 30 (LinkedIn : 10/01/2027 9 h 10, vignette) | 11/01/2027 |
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, LinkedIn) | 10/01/2027 20 h 30 | 11/01/2027 |
 | wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 03/01/2027 20 h 30 | 04/01/2027 |
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
@@ -26,3 +26,4 @@
 | zj848io0 | Posts X de data-dz, 9 visuels (X, Buffer projet 2 ; images copiées par Buffer) | 29/12/2026 → 02/02/2027 12 h 30 | 03/02/2027 |
 | bim4sxn4 | Animaux d'Algérie (Instagram, TikTok ; PDF LinkedIn prêt, pas programmé ; images copiées par Buffer) | 14/01/2027 20 h 30 | 15/01/2027 |
 | dlybr9u8 | Posts « coulisses » LinkedIn (IA, robots, barrages) et images X corrigées (IA, robots) ; images copiées par Buffer | 29/12/2026 → 12/01/2027 | 13/01/2027 |
+| qg6uc101 | Constantine, épisode 1, vidéo avec voix (Instagram, TikTok) | 29/12/2026 20 h 30 | 30/12/2026 |
