@@ -27,3 +27,4 @@
 | bim4sxn4 | Animaux d'Algérie (Instagram, TikTok ; PDF LinkedIn prêt, pas programmé ; images copiées par Buffer) | 14/01/2027 20 h 30 | 15/01/2027 |
 | dlybr9u8 | Posts « coulisses » LinkedIn (IA, robots, barrages) et images X corrigées (IA, robots) ; images copiées par Buffer | 29/12/2026 → 12/01/2027 | 13/01/2027 |
 | qg6uc101 | Constantine, épisode 1, vidéo avec voix (Instagram, TikTok) | 29/12/2026 20 h 30 | 30/12/2026 |
+| zi0azmiu | Post X technique « We read pixels » (X, Buffer projet 2 ; image copiée par Buffer) | 29/12/2026 12 h 30 | 30/12/2026 |
