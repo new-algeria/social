@@ -18,7 +18,7 @@
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, LinkedIn) | 10/01/2027 20 h 30 | 11/01/2027 |
 | wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 03/01/2027 20 h 30 | 04/01/2027 |
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
-| 1c63v41b | PDF des carrousels LinkedIn (11/12 → 24/12, agriculture décalé au 10/01/2027, Internet/5G au 29/12) | 10/01/2027 9 h 10 | 11/01/2027 |
+| 1c63v41b | PDF des carrousels LinkedIn ; agriculture repassé en brouillon le 30/12 (en français) | sans date | **à garder** tant que le brouillon LinkedIn agriculture n'est pas refait |
 | bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
 | ssjghg38 | PDF et vignettes des carrousels LinkedIn : Sommets (publié le 28/12), La nuit (03/01/2027) ; Séismes, Climat et Bibliothèques en brouillon, sans date | 03/01/2027 9 h 10, puis à reprogrammer | **à garder** tant que les trois brouillons LinkedIn ne sont pas publiés |
 | nzev9fhf | Alger, n° 1 en Algérie, carrousel LinkedIn (slides de y7qyc1ys) | 22/12/2026 9 h 10 | 23/12/2026 |
@@ -27,7 +27,7 @@
 | bim4sxn4 | Animaux d'Algérie (Instagram, TikTok ; PDF LinkedIn prêt, pas programmé ; images copiées par Buffer) | 14/01/2027 20 h 30 | 15/01/2027 |
 | dlybr9u8 | Posts « coulisses » LinkedIn (IA, robots, barrages) et images X corrigées (IA, robots) ; images copiées par Buffer | 29/12/2026 → 12/01/2027 | 13/01/2027 |
 | qg6uc101 | Constantine, épisode 1, vidéo avec voix (Instagram, TikTok) | 29/12/2026 20 h 30 | 30/12/2026 |
-| zi0azmiu | Post X technique « We read pixels » (X, Buffer projet 2 ; image copiée par Buffer) | en brouillon, pas de date | à supprimer après publication |
+| zi0azmiu | Post X technique « We read pixels » (X, Buffer projet 2 ; image copiée par Buffer) | 10/01/2027 12 h 30 | 11/01/2027 |
 | ar64vgi6 | Post X « 48 → 69 wilayas » (X, Buffer projet 2 ; image copiée par Buffer) | 29/12/2026 12 h 30 | 30/12/2026 |
 | kq7v2xhe | Visuels X en anglais : question, 5G, barrages, animaux, Ramadan (X, Buffer projet 2 ; images copiées par Buffer) | 31/12/2026 → 02/02/2027 12 h 30 | 03/02/2027 |
 | tz4m9wqd | LinkedIn en anglais : robots, barrages (images copiées par Buffer) | 05/01 et 12/01/2027 9 h 10 | 13/01/2027 |
