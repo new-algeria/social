@@ -16,6 +16,7 @@ Il ne doit **jamais être référencé** ni lié depuis un site, un post ou un R
 - **Jamais de post le vendredi ni le samedi** (week-end en Algérie : un post LinkedIn du vendredi n'a eu que 5 likes). Publier du dimanche au jeudi.
 - **LinkedIn le matin à 9 h 10 (heure d'Alger)**. Instagram et TikTok restent le soir (20 h 30).
 - **Mettre l'Algérie en valeur à chaque post** : photo de l'Algérie en slide 1 quand c'est possible (paysage, ville, monument, fierté nationale), angle positif, chiffres qui parlent des Algériens.
+- **Langues (30/12/2026)** : LinkedIn et X en **anglais** (texte et visuel) ; Instagram en **français mélangé de darija** écrite comme les gens l'écrivent (lettres latines : « chouf », « 3lah », « khouya ») ; TikTok en **français**. Jamais de drapeau français pour désigner une langue.
 - Carrousels de 5 slides 1080 × 1350, photo réaliste et accrocheuse en haut de la slide 1.
 - **Les photos sont toujours choisies et fournies par le propriétaire** (il a l'œil) : ne jamais en chercher ni en choisir une soi-même. Pour un nouveau post, lui demander la photo ; en attendant, préparer les textes et le reste du carrousel.
 - Titres qui finissent par « en Algérie 🇩🇿 ». Données OpenStreetMap : « estimé(e)s ».

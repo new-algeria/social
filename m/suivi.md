@@ -29,3 +29,4 @@
 | qg6uc101 | Constantine, épisode 1, vidéo avec voix (Instagram, TikTok) | 29/12/2026 20 h 30 | 30/12/2026 |
 | zi0azmiu | Post X technique « We read pixels » (X, Buffer projet 2 ; image copiée par Buffer) | en brouillon, pas de date | à supprimer après publication |
 | ar64vgi6 | Post X « 48 → 69 wilayas » (X, Buffer projet 2 ; image copiée par Buffer) | 29/12/2026 12 h 30 | 30/12/2026 |
+| kq7v2xhe | Visuels X en anglais : question, 5G, barrages, animaux, Ramadan (X, Buffer projet 2 ; images copiées par Buffer) | 31/12/2026 → 02/02/2027 12 h 30 | 03/02/2027 |
