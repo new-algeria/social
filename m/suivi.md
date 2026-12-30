@@ -16,7 +16,7 @@
 | 4bik7ktu | La recherche algérienne explose (Instagram, TikTok, LinkedIn) | 23/12/2026 20 h 30 | 24/12/2026 |
 | fsyics04 | Ce que l'Algérie produit le plus, agriculture (Instagram, TikTok, LinkedIn) | 05/01/2027 20 h 30 (LinkedIn : 10/01/2027 9 h 10, vignette) | 11/01/2027 |
 | bv9otd2r | Les plus hauts sommets d'Algérie (Instagram, TikTok, LinkedIn) | 10/01/2027 20 h 30 | 11/01/2027 |
-| wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | 03/01/2027 20 h 30 | 04/01/2027 |
+| wmv7s0ge | L'Algérie la nuit (Instagram, TikTok) | en brouillon, à reprogrammer (était le 03/01/2027) | à garder tant que les brouillons existent |
 | gkzxok7k | Le climat en 2050 (Instagram, TikTok) | 04/01/2027 20 h 30 | 05/01/2027 |
 | 1c63v41b | PDF des carrousels LinkedIn ; agriculture repassé en brouillon le 30/12 (en français) | sans date | **à garder** tant que le brouillon LinkedIn agriculture n'est pas refait |
 | bmcpe5nf | Pour les devs : la lumière de la nuit, méthode (LinkedIn) | 15/12/2026 12 h 30 | 16/12/2026 |
