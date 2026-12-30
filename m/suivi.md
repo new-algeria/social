@@ -31,4 +31,4 @@
 | ar64vgi6 | Post X « 48 → 69 wilayas » (X, Buffer projet 2 ; image copiée par Buffer) | 29/12/2026 12 h 30 | 30/12/2026 |
 | kq7v2xhe | Visuels X en anglais : question, 5G, barrages, animaux, Ramadan (X, Buffer projet 2 ; images copiées par Buffer) | 31/12/2026 → 02/02/2027 12 h 30 | 03/02/2027 |
 | tz4m9wqd | LinkedIn en anglais : robots, barrages (images copiées par Buffer) | 05/01 et 12/01/2027 9 h 10 | 13/01/2027 |
-| jnhev8hc | Vidéo « 3 villes en 3D » (X en anglais ; LinkedIn à programmer ; vidéo copiée par Buffer) | X 31/12/2026 12 h 30, LinkedIn à fixer | **à garder** tant que le post LinkedIn n'est pas programmé |
+| jnhev8hc | Vidéo « 3 villes en 3D » (X et LinkedIn en anglais ; vidéo copiée par Buffer) | X 31/12/2026 12 h 30, LinkedIn 07/01/2027 9 h 10 | 08/01/2027 |
