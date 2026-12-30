@@ -27,7 +27,7 @@
 | bim4sxn4 | Animaux d'Algérie (Instagram, TikTok ; PDF LinkedIn prêt, pas programmé ; images copiées par Buffer) | 14/01/2027 20 h 30 | 15/01/2027 |
 | dlybr9u8 | Posts « coulisses » LinkedIn (IA, robots, barrages) et images X corrigées (IA, robots) ; images copiées par Buffer | 29/12/2026 → 12/01/2027 | 13/01/2027 |
 | qg6uc101 | Constantine, épisode 1, vidéo avec voix (Instagram, TikTok) | 29/12/2026 20 h 30 | 30/12/2026 |
-| zi0azmiu | Post X technique « We read pixels » (X, Buffer projet 2 ; image copiée par Buffer) | 10/01/2027 12 h 30 | 11/01/2027 |
+| zi0azmiu | « We read pixels » (X et LinkedIn ; images copiées par Buffer) | X 10/01/2027 12 h 30, LinkedIn 12/01/2027 9 h 10 | 13/01/2027 |
 | ar64vgi6 | Post X « 48 → 69 wilayas » (X, Buffer projet 2 ; image copiée par Buffer) | 29/12/2026 12 h 30 | 30/12/2026 |
 | kq7v2xhe | Visuels X en anglais : question, 5G, barrages, animaux, Ramadan (X, Buffer projet 2 ; images copiées par Buffer) | 31/12/2026 → 02/02/2027 12 h 30 | 03/02/2027 |
 | tz4m9wqd | LinkedIn en anglais : robots, barrages (images copiées par Buffer) | 05/01 et 12/01/2027 9 h 10 | 13/01/2027 |
