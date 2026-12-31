@@ -33,3 +33,4 @@
 | tz4m9wqd | LinkedIn en anglais : robots, barrages (images copiées par Buffer) | 05/01 et 12/01/2027 9 h 10 | 13/01/2027 |
 | jnhev8hc | Vidéo « 3 villes en 3D » (X et LinkedIn en anglais ; vidéo copiée par Buffer) | X 31/12/2026 12 h 30, LinkedIn 07/01/2027 9 h 10 | 08/01/2027 |
 | 0c3o4rfc | Bilan de l'année, mur d'illustrations (LinkedIn ; image copiée par Buffer) | 31/12/2026 9 h 10 | 01/01/2027 |
+| c54w1yuz | Post X « la Casbah vue par l'IA » (X, Buffer projet 2 ; image copiée par Buffer) | 03/01/2027 12 h 30 | 04/01/2027 |
